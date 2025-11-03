@@ -1,0 +1,6 @@
+test_output/
+test_output_test_aoi/
+*.pyc
+__pycache__/
+.env/
+
